@@ -138,3 +138,7 @@ It's a standard Next.js app, so you can import the repo into [Vercel](https://ve
 - Notes live in one browser. There is no sync between devices yet.
 - The microphone only works on `localhost` or HTTPS.
 - Developed and checked in Chrome. Safari, Firefox and real phones are untested.
+
+## 📄 License
+
+[MIT](LICENSE)
